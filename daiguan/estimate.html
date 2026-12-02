@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>代管收益試算｜算算每月實拿多少｜建丞房產筆記</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="輸入月租金，立刻算出代管每月、每年實拿多少（管理費為租金的 10%）。想知道包租可以拿多少？免費評估。包租代管服務由佺佳有限公司提供。">
+<link rel="canonical" href="https://jiancheng.tw/daiguan/estimate.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:site_name" content="買房賣房之間｜房產筆記">
+<meta property="og:url" content="https://jiancheng.tw/daiguan/estimate.html">
+<meta property="og:title" content="代管收益試算｜輸入月租金，算出每月實拿">
+<meta property="og:description" content="管理費為租金的 10%。想知道包租能拿多少，免費評估。">
+<meta property="og:image" content="https://jiancheng.tw/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/">買房賣房之間<span>｜</span>房產筆記</a>
+    <nav class="nav" aria-label="頁面導覽">
+      <a href="/#services">買房賣房</a><a href="/daiguan/">包租代管</a><a href="/daiguan/#compare">包租 vs 代管</a><a href="/daiguan/estimate.html" aria-current="page">收益試算</a><a href="/daiguan/#faq">常見問題</a><a href="#contact">聯絡</a>
+    </nav>
+    <a class="btn btn-line btn-sm" href="https://line.me/R/ti/p/@iow3006w" target="_blank" rel="noopener">加 LINE</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="phero">
+    <div class="wrap">
+      <div class="crumb"><a href="/">首頁</a> › <a href="/daiguan/">包租代管</a> › 收益試算</div>
+      <span class="entity">服務提供：佺佳有限公司</span>
+      <h1>代管，我<span class="hl">每月實拿</span>多少？</h1>
+      <p class="sub">輸入房子目前（或預計）的月租金，馬上看到扣掉管理費之後，您每月與每年實拿多少。</p>
+    </div>
+  </section>
+
+  <section class="sec" style="padding-top:8px" aria-label="試算">
+    <div class="wrap">
+      <div class="calc">
+        <form class="panel" id="f" onsubmit="return false" novalidate>
+          <h2>填入租金</h2>
+          <div class="field">
+            <label for="rent">每月租金（元）</label>
+            <input id="rent" name="rent" type="text" inputmode="numeric" autocomplete="off" placeholder="例如 25000" aria-describedby="rent-hint">
+            <span class="hint" id="rent-hint">房客每月實際付的租金。</span>
+          </div>
+          <div class="field">
+            <label for="rate">管理費率</label>
+            <input id="rate" type="text" value="租金的 10%" disabled>
+            <span class="hint">代管管理費為租金的 10%。</span>
+          </div>
+        </form>
+
+        <div class="panel" aria-live="polite">
+          <h2>代管試算結果</h2>
+          <div id="empty" class="empty">輸入月租金後，結果會在這裡出現。</div>
+          <div id="out" class="res" hidden>
+            <div class="line"><span>每月租金</span><b id="o-rent">—</b></div>
+            <div class="line"><span>每月管理費（10%）</span><b id="o-fee">—</b></div>
+            <div class="line total"><span>每月實拿</span><b id="o-net">—</b></div>
+            <div class="line"><span>每年實拿（12 個月）</span><b id="o-year">—</b></div>
+          </div>
+          <p class="note-small">此為概算：假設全年 12 個月都有租出，未扣除房屋稅、所得稅、空置期間與其他修繕支出。實際服務範圍與費用以合約為準。</p>
+
+          <div class="cta-box">
+            <p>想知道這間房子「包租」每月能固定拿多少？</p>
+            <a class="btn btn-line" id="line-cta" href="https://line.me/R/ti/p/@iow3006w" target="_blank" rel="noopener">加 LINE，免費評估可包租租金</a>
+            <button class="copy" type="button" id="copy-msg" hidden>複製我的試算，貼到 LINE</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<section class="contact" id="contact" aria-labelledby="ct-h">
+  <div class="wrap">
+    <div>
+      <h2 id="ct-h">想比較包租和代管？先聊聊</h2>
+      <p class="lead">把房子的地點、坪數、現況說給我聽，我免費評估適合哪一種。</p>
+      <div class="cta-row"><a class="btn btn-line" href="https://line.me/R/ti/p/@iow3006w" target="_blank" rel="noopener">加 LINE 官方帳號</a>
+      <a class="btn btn-ghost" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)" href="tel:0989181777">撥打 0989-181-777</a></div>
+    </div>
+    <div class="cbox">
+      <div class="crow"><div><div class="k">Facebook 粉絲專頁</div><div class="v" style="font-size:17px">房東管家－包租代管實戰筆記</div></div><a class="copy" style="text-decoration:none" href="https://www.facebook.com/1025471393976409" target="_blank" rel="noopener">前往</a></div>
+      <div class="crow"><div><div class="k">更多說明</div><div class="v" style="font-size:17px">包租 vs 代管、流程、費用</div></div><a class="copy" style="text-decoration:none" href="/daiguan/">前往</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><b>包租代管</b>：佺佳有限公司｜包租代管業登記字號：113年新北府地價字第1130746383號</span>
+    <span><b>買賣・仲介出租</b>：台灣房屋鑫典團隊｜左岸不動產有限公司｜新北市三重區五谷王北街 131 號</span>
+    <span>營業員：陳建丞 (96)登字第091855號｜經紀人：黃怡禎 (111)桃市經字第001893號</span>
+    <span>兩者為不同公司，簽約對象以合約載明為準。<a href="/">回首頁（買房賣房）</a></span>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-line" href="https://line.me/R/ti/p/@iow3006w" target="_blank" rel="noopener">加 LINE 免費評估</a>
+  <a class="btn btn-ghost" href="tel:0989181777">打電話</a>
+</div>
+
+<script src="/assets/site.js"></script>
+<script>
+(function(){
+  var FEE_RATE = 0.10;            // 代管管理費率：要改費率只改這裡
+  var MAX = 9999999;
+  var rent = document.getElementById('rent');
+  var out = document.getElementById('out'), empty = document.getElementById('empty');
+  var copyBtn = document.getElementById('copy-msg');
+  var tracked = false, msg = '';
+  function fmt(n){ return 'NT$ ' + Math.round(n).toLocaleString('en-US'); }
+  function digits(s){ return (s || '').replace(/[^\d]/g,''); }
+  function render(){
+    var d = digits(rent.value);
+    var v = d ? Math.min(parseInt(d,10), MAX) : 0;
+    rent.value = v ? v.toLocaleString('en-US') : '';
+    if(!v){ out.hidden = true; empty.hidden = false; copyBtn.hidden = true; return; }
+    var fee = v * FEE_RATE, net = v - fee;
+    document.getElementById('o-rent').textContent = fmt(v);
+    document.getElementById('o-fee').textContent = '− ' + fmt(fee);
+    document.getElementById('o-net').textContent = fmt(net);
+    document.getElementById('o-year').textContent = fmt(net * 12);
+    out.hidden = false; empty.hidden = true; copyBtn.hidden = false;
+    msg = '我想了解包租代管。我的房子月租金約 ' + v.toLocaleString('en-US') + ' 元（代管試算每月實拿約 ' + Math.round(net).toLocaleString('en-US') + ' 元），想請您免費評估可包租租金。';
+  }
+  rent.addEventListener('input', render);
+  rent.addEventListener('blur', function(){ if(!tracked && digits(rent.value)){ tracked = true; if(window.siteTrack) window.siteTrack('calc'); } });
+  copyBtn.addEventListener('click', function(){
+    var o = copyBtn.textContent;
+    function done(){ copyBtn.textContent = '已複製，到 LINE 貼上'; setTimeout(function(){ copyBtn.textContent = o; }, 2200); }
+    function fallback(){ var t = document.createElement('textarea'); t.value = msg; document.body.appendChild(t); t.select(); try{ document.execCommand('copy'); done(); }catch(e){} document.body.removeChild(t); }
+    try{ navigator.clipboard.writeText(msg).then(done, fallback); }catch(e){ fallback(); }
+  });
+  render();
+})();
+</script>
+</body>
+</html>
